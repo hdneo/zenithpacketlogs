@@ -1,0 +1,26 @@
+# What was captured ? 
+
+Mob fights to identify mob spawns
+
+
+Here are some Mobs that are inside (with drop if anything was dropped)
+
+Name: Essence wolf 
+Level 14
+Drop: Essence Wolfs Fang
+
+Name: Rivu Ranger
+Level: 14
+
+Name: Rivu Ranger
+Level: 17
+Drops:
+- Enchanted Shoes
+- Ent Leaf
+
+
+Name: Nightshade 
+Level: 17
+Drops:
+- Basil Noodles
+- Ent Leaf

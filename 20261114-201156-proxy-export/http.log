@@ -1,0 +1,1501 @@
+HTTP [20:13:16.405 2026-11-14] GET https://nexus.zenithmmo.com/api/status -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:16 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"22-tYWEmpNhQ9m4SJr1lb/DcLKcGls"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IgY7k0%2BMNccesRfKArpShntPcQITEgcnOQUAXRKxHNfkYw4LfdXPbw32gFGtnJIy8n1FO6hMn8hkp8Zk2%2B8%2F6e2L3jG6tCZYMoP2LmUzumH83bsz9YAXyPrRb0IaZdzG2o6pk0k%3D"}]}
+Server: cloudflare
+CF-RAY: a5a8551a59b8715d-DUS
+Content-Type: application/json; charset=utf-8
+Content-Length: 34
+--- Response body
+{"message":"","loginEnabled":true}
+
+
+HTTP [20:13:16.725 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:16 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AT3FCd08uu7aVeVmcpN4%2B9Xej1umzt0gcSwPJqzz%2BpOPkRcobuXmbT05hap%2F7CHX2JtmsAsGCNwio4NLr0MTUJyGf2Ni3d4U2foLgGZGZrWCFCAn8KNk38YRs4J46RjDodthvRg%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a8551dcccc715d-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a8551dcccc715d',t:'MTc5NDY4MzU5Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a8551dcccc715d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:22.547 2026-11-14] GET https://nexus.zenithmmo.com/api/news/dev -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:22 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"186-sMWA4Zg45AHgK5JMD7723akpvTI"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FwNm9TivLVkRBiQasMmE7TfC6uSPRQNbi3TPqHj%2Bhd0dgxOkOSGitfnCPdMj6EFAw986L9cV8dmNxX7BV%2FPkaYPySvUXdGif82PPo8%2F%2FnhLaqdMOfIndwJvIQb7fZqYC%2BU7i1FY%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855424e93715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+[{"time":"2021-05-02T11:26:00.000Z","title":"Hello Developers!","content":"You are currently using DEVELOPMENT settings. These are the correct settings when you are on branches /develop or /minor. Make sure to connect to a shard the works well with your client / current version in Unity.\n\n\u003Ci\u003EThis\u003C/i\u003E is a test of text formatting.\n\u003Ccolor=#00FFFF\u003EThis\u003C/color\u003E is a test of font color."}]
+
+
+HTTP [20:13:22.718 2026-11-14] GET https://nexus.zenithmmo.com/api/build/56557 -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:22 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"5a6-Ti856jYdUQQNGlfCHVtf6XB/lVU"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PtyYy%2FdicxTp3rovPeQWIX8l3Wh15QQKfwO3%2Ff7nIQnPs4MkbfWNEdnsioBZwo%2Bl30YBS5iwPZaK8iYoiS7HUWEs9BKvAfNwyX6UfC3KzfdjQ%2B4vUR2bp%2BbIQJFd4rtWDSGuFH4%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855437f90715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"environment":"prod","featureFlags":{"FULL_BODY_TRACKING":1,"REROLL":1,"SUMMONING":1,"BUG_CATCHING":1,"BOARD_GAMES":1,"BUG_CATCHING_TRAP_PULL":0,"FIX_DUPLICATED_ITEM_STACKS_ON_LOGIN":1,"USE_LOCAL_SYNTH_STATIONS":1,"SEND_QUEST_MESSAGES_FOR_CONSUMING_FOOD":1,"IGNORE_ALL_TIME_LIMITS":0,"USE_NEW_HUD":0,"USE_RADIAL_MENU":0,"ALLOW_SOCIAL_MODE":0,"ENABLE_INVENTORY_SORTING":0,"DELETE_ALL_OWNED_ITEMS_ON_LOGOUT":1,"ENABLE_TOXMOD_PSVR":0,"WINTER_HOLIDAY_EVENT":0,"COSMETIC_EVENTS_2":1,"MAGITEK_EVENT":1,"SHOW_DEPRECATED_BUILD_PANEL":1,"AIM_ASSIST_TOGGLE":1,"DEBUG_RENDERING":0,"ENABLE_GUEST_LOGIN":0,"NDA_BUILD":0,"NO_STREAMING":0,"PVP_ARENA":1,"PVP_FF_MODE":0,"UNITY_LOGS_OFF":1,"WEAKPOINT_TESTS":0,"LIFESKILLS_HARVESTING":1,"CYBER_NINJA":1,"PERFORMANCE_METRICS":1,"VERSION131":1,"VERSION132":1,"NUKE_LIGHT_PROBES":1,"VERSION14":1,"LOWER_QUEST3_GRASS":1,"DISABLE_REFLECTION_PROBE":1,"UNLIMITED_PLAYER_HOUSING":0,"PROFILING_MODE":0,"NO_GC_AFTER_SCENE_UNLOAD":1,"LIGHT_TRAILS":0,"LEADERBOARDS":1,"HIGH_FIVES":0,"DONT_FREE_MEMORY":1,"DEBUG_SHORTCUTS":0,"DEV_SETTINGS":0,"ALWAYS_OFFER_QUESTS":0,"ALWAYS_OFFER_DEVMARKED_QUESTS":0,"TEST_IAP_FOR_FREE":0,"S2S_PROD":1,"FORCE_QUEST_STATE":1,"CROSS_SHARD_CITIES":1,"ALWAYS_FAIL_PLAYFAB":0,"DONT_DO_SEASONAL_RESET_IF_NO_PERSISTENCE":0,"LEADERBOARD_TESTS":0,"S2S_QA":0,"FPS_DISPLAY":0,"INFINITE_VOIP_DISTANCE_ENABLED":0,"SILENCE_PLAYFAB":1,"DISABLE_FAST_FLY_IN_INSTANCES":1,"ALLOW_FAST_FLY":1,"PLAYER_TRADING":1}}
+
+
+HTTP [20:13:23.218 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:23 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6wEkGWIpUK8s081howAej2hgSIXv5ymrX0mrjzD0WIPJKuoh%2FPw4o%2BvsJUbTSTbBntcrbW%2B1pyomA8w%2Fv%2BMQSijeOhaWsjhUyc9mcH5NvqzhzZdVI0rcB9SW905aiQCKw%2FNvqjE%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a855469a73715d-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a855469a73715d',t:'MTc5NDY4MzYwMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a855469a73715d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:25.819 2026-11-14] GET https://nexus.zenithmmo.com/api/build/56557 -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:25 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"5a6-Ti856jYdUQQNGlfCHVtf6XB/lVU"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Lfnt%2BtOvuzhMEJhArAb27o1cEpwsQ%2BW6KpNTy%2BYng%2F5PC7f0iFhUOpKfLTs%2B08w%2BPwiPyoZxMy%2F9XUutSym8gsJQ1LIHbitpVOUQSgHe7eMm1nLHeKxu03YNGEc2taMQrar9yzk%3D"}]}
+Server: cloudflare
+CF-RAY: a5a85556e8f9715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"environment":"prod","featureFlags":{"FULL_BODY_TRACKING":1,"REROLL":1,"SUMMONING":1,"BUG_CATCHING":1,"BOARD_GAMES":1,"BUG_CATCHING_TRAP_PULL":0,"FIX_DUPLICATED_ITEM_STACKS_ON_LOGIN":1,"USE_LOCAL_SYNTH_STATIONS":1,"SEND_QUEST_MESSAGES_FOR_CONSUMING_FOOD":1,"IGNORE_ALL_TIME_LIMITS":0,"USE_NEW_HUD":0,"USE_RADIAL_MENU":0,"ALLOW_SOCIAL_MODE":0,"ENABLE_INVENTORY_SORTING":0,"DELETE_ALL_OWNED_ITEMS_ON_LOGOUT":1,"ENABLE_TOXMOD_PSVR":0,"WINTER_HOLIDAY_EVENT":0,"COSMETIC_EVENTS_2":1,"MAGITEK_EVENT":1,"SHOW_DEPRECATED_BUILD_PANEL":1,"AIM_ASSIST_TOGGLE":1,"DEBUG_RENDERING":0,"ENABLE_GUEST_LOGIN":0,"NDA_BUILD":0,"NO_STREAMING":0,"PVP_ARENA":1,"PVP_FF_MODE":0,"UNITY_LOGS_OFF":1,"WEAKPOINT_TESTS":0,"LIFESKILLS_HARVESTING":1,"CYBER_NINJA":1,"PERFORMANCE_METRICS":1,"VERSION131":1,"VERSION132":1,"NUKE_LIGHT_PROBES":1,"VERSION14":1,"LOWER_QUEST3_GRASS":1,"DISABLE_REFLECTION_PROBE":1,"UNLIMITED_PLAYER_HOUSING":0,"PROFILING_MODE":0,"NO_GC_AFTER_SCENE_UNLOAD":1,"LIGHT_TRAILS":0,"LEADERBOARDS":1,"HIGH_FIVES":0,"DONT_FREE_MEMORY":1,"DEBUG_SHORTCUTS":0,"DEV_SETTINGS":0,"ALWAYS_OFFER_QUESTS":0,"ALWAYS_OFFER_DEVMARKED_QUESTS":0,"TEST_IAP_FOR_FREE":0,"S2S_PROD":1,"FORCE_QUEST_STATE":1,"CROSS_SHARD_CITIES":1,"ALWAYS_FAIL_PLAYFAB":0,"DONT_DO_SEASONAL_RESET_IF_NO_PERSISTENCE":0,"LEADERBOARD_TESTS":0,"S2S_QA":0,"FPS_DISPLAY":0,"INFINITE_VOIP_DISTANCE_ENABLED":0,"SILENCE_PLAYFAB":1,"DISABLE_FAST_FLY_IN_INSTANCES":1,"ALLOW_FAST_FLY":1,"PLAYER_TRADING":1}}
+
+
+HTTP [20:13:26.769 2026-11-14] GET https://ramenvr.sfo3.digitaloceanspaces.com/builds/ptr_meta_data.json -> 200
+--- Request headers
+Accept: */*
+Host: ramenvr.sfo3.digitaloceanspaces.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Accept-Ranges: bytes
+x-rgw-object-type: Normal
+ETag: "a7e4563ad9d4101d3f7ba798751949b0"
+x-amz-request-id: tx00000d83ef91bbbb0c465-006af8b2d6-b586b787-sfo3a
+Date: Sat, 14 Nov 2026 19:13:26 GMT
+Vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method
+Strict-Transport-Security: max-age=15552000; includeSubDomains; preload
+Content-Length: 1233
+Last-Modified: Wed, 07 Feb 2024 22:39:44 GMT
+Content-Type: application/json
+--- Response body
+{"47091":{"prodOrPtr":"prod","code":"","requireNDA":false,"shardTagOverride":"prod-build31"},"47977":{"prodOrPtr":"prod","code":"","requireNDA":false,"shardTagOverride":"skill-tree"},"52018":{"prodOrPtr":"PTR","code":"pre-alpha","requireNDA":true,"shardTagOverride":""},"52120":{"prodOrPtr":"PTR","code":"pre-alpha","requireNDA":true,"shardTagOverride":""},"52204":{"prodOrPtr":"PTR","code":"pre-alpha","requireNDA":true,"shardTagOverride":""},"52209":{"prodOrPtr":"PTR","code":"pre-alpha","requireNDA":true,"shardTagOverride":""},"52213":{"prodOrPtr":"PTR","code":"pre-alpha","requireNDA":true,"shardTagOverride":""},"53278":{"prodOrPtr":"PTR","code":"Alpha012924","requireNDA":true,"shardTagOverride":""},"53319":{"prodOrPtr":"PTR","code":"Alpha012924","requireNDA":true,"shardTagOverride":""},"53338":{"prodOrPtr":"PTR","code":"Alpha012924","requireNDA":true,"shardTagOverride":""},"53348":{"prodOrPtr":"PTR","code":"Alpha012924","requireNDA":true,"shardTagOverride":""},"53424":{"prodOrPtr":"PTR","code":"Alpha012924","requireNDA":true,"shardTagOverride":""},"53531":{"prodOrPtr":"PTR","code":"PrivAlphaIR","requireNDA":true,"shardTagOverride":""}}
+
+
+HTTP [20:13:28.681 2026-11-14] POST https://skywave.zenithmmo.com/api/game/checksteam -> 200
+--- Request headers
+Accept: */*
+Host: skywave.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 551
+auth: Bearer be4ba5c7-4314-48c6-8b97-9991cae08c51
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"code":"4d8402695BE83Fe4655973C2205bb1634d3c3492a4ce08335de5441d2a3cbf6b11fa3b40712b47d5E862e9c42A78F17c45e150c5E60fcf9e65951f572d8488092337337049afc0516173024258a27382045addDF5a94e0adf074E36DaF1f75639e6cCb28bf49bc5aD301e6a1e78cd93365dbff3c9586d6ea5b08cAE53C5ED9c763aBF01fe0877A562AcbaCa7300d9329f191bed0284f5bb4ef941c64dAEDcAc011a8DebFD5EF8e5Aa850AD8D9124d8f0AaD5117D017A0B5d8e3a5fe05C10376feddad12043d25ACDc559Ef13d589588D998f6e3891Cc6f0Cc18bfe6e11bb18Bb8bD347dbeb3aa3380D19bAD6a04F42bB","user_id":"cfd8fc8fb284c32c4","version":"56557","ps5":false}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:28 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-store, must-revalidate, no-cache, private
+Pragma: no-cache
+Set-Cookie: __lb_yl=_GnEYIhKsjturgH6zErzjUlBT8KlLATkR6G3cmCKhWA-2314109009.7171803-5.9.7.9-2XwDePEwYrq.rDLeNfTTyDI_r7QuQIGZxmUg9nAGLq2E3l7_S4DZLFW.NZ8cyuYB9ipTFcK8bDHDhUYB9jAhbwYthAvxadlq5NN10TZDppH79hbh0ta5nTdVkZZcq1ur; ZkbiSsep; ApqkDhwj=Elvx; Xlohbqixbvl; Xjnhqx; Gfsb=/; Fbgiqx=hwnnebf.zqjfzpvms.agc; Iaocctm=Bjv, 47 Elk 1418 28:04:55 IUJ
+ETag: W/"54-jgxrnXRA1IhC5FpzgzlV+ORXm1M"
+Vary: Accept-Encoding
+Server: cloudflare
+x-do-app-origin: 181e617d-e6a6-11ec-b1dc-0c42a19a82a7
+x-do-orig-status: 200
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GPfR9G13Bpkq%2FZDIQuuOYJVzOJhDKLrytyWZaX1UXzPdbIe1cF%2FlM%2FnxFfmQRJsQSlObR5yHBEBc2BxGrGCOAKWOuW9vbRP%2F2bbyQtHPMZKNPZvLfkmgus%2BLUWcEXHozeK1VW67nSw%3D%3D"}]}
+CF-RAY: a5a855626a63e969-DUS
+Content-Type: application/json; charset=utf-8
+Expires: -1
+--- Response body
+{"hasAccount":true,"email":"uhrsctyc@zawnf.fyl","username":"iqsllgvw","isPTR":false}
+
+
+HTTP [20:13:31.332 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:31 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7gBrFpj4eodqtnzTaFNW1MsddZ9OTWdaXTyDJ0bu7Js3BvsZLIe2sQVhcZOANZ2PI1IglZKr9UJDYdGRV9B72Rfu6uIw1MQdo4U1A4ynfntSYY8gp%2FC3jyibsXPDGArL%2B0h8%2Fvw%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a855794fba715d-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a855794fba715d',t:'MTc5NDY4MzYxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a855794fba715d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:36.947 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:36 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uICrgbE50RKty8ClcbxvPIXuj32ramSAkEwbGf26thTmB8L%2BbebKt67Icg2NyiKid6%2BWYiJ5%2Bl%2BGv9nTYN2Yie4U2hMp8LY898srzBLvD2mCbNSmMK0auLwBFBBIFyNA12vratE%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a8559c5c6f715d-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a8559c5c6f715d',t:'MTc5NDY4MzYxNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a8559c5c6f715d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:37.402 2026-11-14] POST https://skywave.zenithmmo.com/api/game/loginsteam -> 200
+--- Request headers
+Accept: */*
+Host: skywave.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Cookie: __bj_eq=_IbVRMkUyofprtJ1aIycjQjMJ6CcPSJcW0C7umEIxXG-0744701474.8042642-9.7.4.9-1VhRuEFsHbc.rNZeYsCFcKF_l1SjYTUZtjBx8iZRVd4A4p0_F7SXEHK.FT5djnOL8ltAWiM9tOGReVRB3vCrytJmpXgwvyko2SL42BPYsgW64irl9zc7gWtMdESis2uj
+Content-Length: 551
+auth: Bearer be4ba5c7-4314-48c6-8b97-9991cae08c51
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"code":"4d8402695BE83Fe4655973C2205bb1634d3c3492a4ce08335de5441d2a3cbf6b11fa3b40712b47d5E862e9c42A78F17c45e150c5E60fcf9e65951f572d8488092337337049afc0516173024258a27382045addDF5a94e0adf074E36DaF1f75639e6cCb28bf49bc5aD301e6a1e78cd93365dbff3c9586d6ea5b08cAE53C5ED9c763aBF01fe0877A562AcbaCa7300d9329f191bed0284f5bb4ef941c64dAEDcAc011a8DebFD5EF8e5Aa850AD8D9124d8f0AaD5117D017A0B5d8e3a5fe05C10376feddad12043d25ACDc559Ef13d589588D998f6e3891Cc6f0Cc18bfe6e11bb18Bb8bD347dbeb3aa3380D19bAD6a04F42bB","user_id":"cfd8fc8fb284c32c4","version":"56557","ps5":false}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:37 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-store, must-revalidate, no-cache, private
+Pragma: no-cache
+cf-cache-status: DYNAMIC
+ETag: W/"1e6-EXH//1Zae4YKEyXEtv4fgWgkbcw"
+Vary: Accept-Encoding
+Server: cloudflare
+x-do-app-origin: 181e617d-e6a6-11ec-b1dc-0c42a19a82a7
+x-do-orig-status: 200
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XR6AKJ4B1klrae5lnspAYPxg%2BdoFedEcOjT%2FqyR%2BFG4hLxmOqcghj3kKt12sKk8TBZdJQRsR%2BY9ABrUlh3nPDPCmd4LlGXmUQWSAwvBPeIhqXoapV5TUDWtujgsJb0vmK56Isknhxg%3D%3D"}]}
+CF-RAY: a5a855979cb1e969-DUS
+Content-Type: application/json; charset=utf-8
+Expires: -1
+--- Response body
+{"errorCode":0,"message":"Logged in using Native ID","success":true,"sessionTicket":"RJ02CB50VJ6FV1H-M0VNYN5E9Z321W8V-238G3F17653649H5-9KO6R-1TE81917600O3SY-Nmpil0e8AlmRUBcTxIXnh62sGvJM\u002BhsVseHnFAPIl1d=","authToken":"roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl","displayName":"iqsllgvw","username":"iqsllgvw","playFabId":"E9992E42BA7B11C"}
+
+
+HTTP [20:13:37.588 2026-11-14] GET https://nexus.zenithmmo.com/api/account/prod/preferences -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Authorization: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:37 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"109d-oS5kZBadGF5Ea+d4ajydNHMvs3Q"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JVDdg1XhJv87jJnIwqHC%2FG%2BLhEdO38HVgSHGBmXJSf9mNwdb8MsG0TEUXqGbtUKXHAZqv%2F3rwLNsU5jyH4koJOUpFn0T43srMLrl2OWI0544tyFqumSLv5%2FIZGV6Vyu5K829p%2FA%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855a0582b715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"shardPrefs":{"homeShard":"\taether_us_east","recentShards":["\taether_us_east","defender_eu","titan_eu","crimson_us_west","dragonfruit_eu","protector-us-west","defender-eu"],"currentSortOrder":3,"currentRegionFilter":null,"homeShardReimagined":""},"homeShardData":{"homeShardName":"defender_3_eu","homeShardLastUpdated":{"value":132879294123268430}},"characterPrefs":{"currentCharacterId":"6c1269bdb47Bc458","characterActivities":[{"characterId":"6c1269bdb47Bc458","activeActivityIds":[],"finishedActivityIds":[]},{"characterId":"c7F57e8Cf743789E","activeActivityIds":[],"finishedActivityIds":[]}],"currentCharacterName":"MxO-Neo"},"comfortPreferences":{"falling":0,"focusUI":false,"gliding":0,"oobDash":false,"turning":4,"climbing":0,"oobBlink":false,"flickDash":false,"hudConfig":{"swap":false,"handPrefs":{"LeftWrist":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"RightWrist":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"LeftBackhand":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"RightBackhand":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}}},"leftWrist":2,"questPrefs":{"Palm":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"Side":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"Attached":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"Backhand":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}}},"rightWrist":1,"legacyPrefs":{"scale":0,"position":{"X":0,"Y":0,"Z":0},"rotation":{"X":0,"Y":0,"Z":0}},"leftBackhand":0,"useLegacyHud":true,"rightBackhand":0,"questHUDLocation":0,"alwaysShowInCombat":true},"oobSticky":true,"SmoothTurn":false,"locomotion":0,"devSettings":{"devSwim":false,"devSpeed":false,"nosDebug":false,"invulnerable":false,"forceInCombat":false,"respawnInPlace":false,"disableVignette":false,"invisibleEnemies":false,"invisiblePlayers":false,"sprintIsDevSpeed":false,"unlimitedStamina":false,"featureFlagOverrides":{}},"glidingMode":2,"volumeMusic":0.724203467,"volumeVoice":5,"allowJumping":true,"headMovement":false,"grapplingHook":0,"volumeSoundFX":0.987648,"equipmentSlots":{"LEFT_HIP":{"size":0.06,"position":{"X":-0.204000011,"Y":0,"Z":0.0610000044},"rotation":1},"RIGHT_HIP":{"size":0.06,"position":{"X":0.204000011,"Y":0,"Z":0.0610000044},"rotation":1},"QUICKSLOT_ONE":{"size":0.06,"position":{"X":0.0510000028,"Y":-0.102000006,"Z":0.204000011},"rotation":1},"QUICKSLOT_ZERO":{"size":0.06,"position":{"X":-0.0510000028,"Y":-0.102000006,"Z":0.204000011},"rotation":1},"BACKSLOT_SPECIAL":{"size":0.06,"position":{"X":0,"Y":0.474,"Z":-0.2},"rotation":0}},"oobSmartCamera":true,"smoothTurnSpeed":1,"volumeVoiceover":1,"allowCameraShake":false,"volumeAmbientSFX":0.0650605261,"audioDeviceConfig":{"WINDOWS_STEAM":{"inputDeviceID":"{0.0.1.00000000}.{edc99817-2a5d-43ad-8384-6995e6cd424e}","outputDeviceID":"Default System Device"},"WINDOWS_OCULUS":{"inputDeviceID":"Default System Device","outputDeviceID":"{0.0.0.00000000}.{76ba0bed-2d62-42a4-b51a-e530165ebc6d}"}},"oobTurnOnTeleport":true,"swapLocomotionHand":false,"swapProjectileHand":false,"overrideAimAssistOn":false,"hasPlayerSetupComfort":true,"equipmentSlotsReimagined":{"LEFT_HIP":{"size":0.001,"position":{"X":-0.2,"Y":0,"Z":0.06},"rotation":1},"RIGHT_HIP":{"size":0.06,"position":{"X":0.2,"Y":0,"Z":0.06},"rotation":1},"QUICKSLOT_ONE":{"size":0.06,"position":{"X":-0.14,"Y":0,"Z":0.18},"rotation":1},"QUICKSLOT_ZERO":{"size":0.06,"position":{"X":-0.22,"Y":0,"Z":0.08},"rotation":1},"BACKSLOT_SPECIAL":{"size":0.06,"position":{"X":0,"Y":0.25,"Z":-0.2},"rotation":1},"BACKSLOT_SPECIAL_LEFT":{"size":0.01,"position":{"X":0,"Y":0.2,"Z":-0.2},"rotation":1},"BACKSLOT_SPECIAL_RIGHT":{"size":0.01,"position":{"X":0,"Y":0.2,"Z":-0.2},"rotation":1}},"fallingVignetteIntensity":0.9,"glidingVignetteIntensity":0.8,"grapplingHookAirtimeMode":true,"turningVignetteIntensity":0.8,"useTriggerToPullArrowNew":false,"climbingVignetteIntensity":0.6,"grapplingHookSnapOnAttach":true,"grapplingHookSnapOnRelease":false,"useHandLocomotionDirection":false,"locomotionVignetteIntensity":0.4,"autoTurnToWalkDirectionInOOB":false,"GrapplingHookVignetteIntensity":0.75}}
+
+
+HTTP [20:13:37.618 2026-11-14] GET https://nexus.zenithmmo.com/api/experiment/prod/client-list -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Authorization: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:37 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"1d-CgXSSiFtgZnr6eY0JWYZTnDLLlU"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=603WF%2B64kTH6pLRGZBuMZ3NzI5S3KH7O%2BwmjL5kZT9wnkAAvBy0f2PMr4OQWeJNPkIwk8V1BbeUgzugAY64IP3ooLohvwcrA%2BYPj77EROC8dTG11RkVu7u%2F0V29USr7QvZ2lLq0%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855a08a0b1633-DUS
+Content-Type: application/json; charset=utf-8
+Content-Length: 29
+--- Response body
+{"nuck-vkbng-nxpziyxty":true}
+
+
+HTTP [20:13:37.869 2026-11-14] GET https://nexus.zenithmmo.com/api/account/prod/relations -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Authorization: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:37 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"34-D/W6p0FlT0nNKiyT7enrACCm150"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=94vxn25rYUi%2FWH8bAvWoNNp%2ByOhHBVJBXFfov56mYPFrCflh3VFZEJN%2BsbPCcsT8Nja50jSY9k6cm7MRc58R8WX2HF%2FYkOrjxagow%2F2v5hJ8odvokqkuVfP6%2BLt0k%2BKACAihWWU%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855a21b2f1633-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"muted":[],"mutedBy":[],"blocked":[],"reported":[]}
+
+
+HTTP [20:13:42.409 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:42 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HPT1QrG7r4p6iPa%2FjWv8JxqLIzzfE4ckWVIZjAlZoIVlbTclE0pcaz5nirEMswxcg%2FybzJ251vGht70kR7hPsgojBOl72aJa6a4fJJZTyEr%2FjHweful5eJf9lgeZ51NM7BK0vho%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a855be9b141633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a855be9b141633',t:'MTc5NDY4MzYyMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a855be9b141633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:42.534 2026-11-14] realm-list-original https://nexus.zenithmmo.com/api/realm/list/prod-build40 -> 0
+--- Request headers
+--- Request body
+{"tidekeeper-oceania":{"name":"tidekeeper_oceania","region":"oceania","workerHost":"34.151.121.204","workerPort":31497,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"defender-eu":{"name":"defender_eu","region":"eu","workerHost":"34.78.7.58","workerPort":31682,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"aether-us-east":{"name":"\taether_us_east","region":"us-east","workerHost":"35.196.23.100","workerPort":30829,"load":0.020833333333333332,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"titan-eu":{"name":"titan_eu","region":"eu","workerHost":"35.205.6.88","workerPort":31505,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"acolyte-us-west":{"name":"acolyte_us_west","region":"us-west","workerHost":"34.82.168.253","workerPort":31776,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"}}
+--- Response headers
+
+
+HTTP [20:13:42.542 2026-11-14] GET https://nexus.zenithmmo.com/api/realm/list/prod-build40 -> 200
+Info: realm list rewritten: tidekeeper-oceania: 34.151.121.204:31497 -> 127.0.0.1:27777; defender-eu: 34.78.7.58:31682 -> 127.0.0.1:27778; aether-us-east: 35.196.23.100:30829 -> 127.0.0.1:27779; titan-eu: 35.205.6.88:31505 -> 127.0.0.1:27780; acolyte-us-west: 34.82.168.253:31776 -> 127.0.0.1:27781
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Authorization: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+Authentication: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:42 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"3af-b0nmoV2ezJr2ankp/xdZawpPK7o"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FGXPr6sAGXNruM5AR9SWEpZ65N8xwgvijZELb0LjVTdcFkV%2BdUUB9IH%2F%2Bk%2FyTKk3yTaZi2Elc3NuwQG1DYW5PhvYdMLM0i7wWfn1HP3iK6iCj4g2d%2FINO4frOWCgEDo%2BwA%2BQftw%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855bec9be715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"tidekeeper-oceania":{"name":"tidekeeper_oceania","region":"oceania","workerHost":"127.0.0.1","workerPort":27777,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"defender-eu":{"name":"defender_eu","region":"eu","workerHost":"127.0.0.1","workerPort":27778,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"aether-us-east":{"name":"\taether_us_east","region":"us-east","workerHost":"127.0.0.1","workerPort":27779,"load":0.020833333333333332,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"titan-eu":{"name":"titan_eu","region":"eu","workerHost":"127.0.0.1","workerPort":27780,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"acolyte-us-west":{"name":"acolyte_us_west","region":"us-west","workerHost":"127.0.0.1","workerPort":27781,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"}}
+
+
+HTTP [20:13:42.792 2026-11-14] POST https://nexus.zenithmmo.com/api/realm/join -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 319
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"projectId":"beta_mexico_eight_889","playFabId":"E9992E42BA7B11C","deploymentId":"aether-us-east","titleId":"4BB7B","token":"roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl"}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:42 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"2f3-8rjW+PasR7lAlCd/3gp1sMLbR5I"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RfYUPp%2BkVbRDIgdp5P91OL8O6LdQhSMOV%2F1EB%2FADb301IOomk8WYzfdrGdsaOnKKbTWWLetY0ob5ZPHJqatEVlKQuUho%2FpLhE8eg3JUnV8vClCHqNeHFStLNxoBM1oJfCoMh7vg%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855c0dd171633-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"joinToken":"cvJaeLljMiGCOqS5MsLoOvM7wWU1PnoLUKU4.vvQcGAFqlM0fYTK7LoJomAfirc17mp7cUKO7HrmusBtyk7N4S9osMrgfAGMzOeMlABAhYzWiSZ45HfY1KXH4HGKgQGO0NUOpJxeyCylsThrbvRL5PdgaMpg5WkvyKkNvHWSwyJLqIjG2FLP2SPB4QsR2.Wp0Aes043BLReC0JnxekDIHRHk3VJ7VuSoiPfImwKYw","identityToken":"rtYmfKxaWbEHAyO8KgJiNyA5wOJ1BesALTX0.xsJ5qSTjLmjmZO1nfKmAsDajgtWlLJE7ZE1rsAIxHbLMMXutXPR4BIXPHNNJFlNlONIbATJuyI2pILC6RiTilQcquc51ja1fGKM0IbnkfDJ7SfzrNue6RcavPdLgGOLfjXPqQsN9UTU4STT3DdQ2.wMcuofZlzvAcT_J9F-vpaK-OEFYRsq9y2f5-sUML0x4","token":"rtYmfKxaWbEHAyO8KgJiNyA5wOJ1BesALTX0.xsJ5qSTjLmjmZO1nfKmAsDajgtWlLJE7ZE1rsAIxHbLMMXutXPR4BIXPHNNJFlNlONIbATJuyI2pILC6RiTilQcquc51ja1fGKM0IbnkfDJ7SfzrNue6RcavPdLgGOLfjXPqQsN9UTU4STT3DdQ2.wMcuofZlzvAcT_J9F-vpaK-OEFYRsq9y2f5-sUML0x4","queuePosition":0}
+
+
+HTTP [20:13:42.817 2026-11-14] GET https://nexus.zenithmmo.com/api/news/prod -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:42 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"144-rJ4PqryyL1FqhRScT8LhvMhqlvg"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vx3T20dc7ZlKVYHYLJCPRVcWHdnFgWoSJ9%2F3DJB49k4XT0iNYzkRjWLtZAC1TDYybL92gogkRO%2BRi7cURTZjbojLKiOLCteJYCTZ%2B1t4oF6WQjvuZvBya1seaghMjY6Ot8OZ%2FLc%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855c0ab07715d-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+[{"time":"2026-11-03T16:02:55.851Z","title":"Shutdown Notice","content":"Zenith\u2019s servers will permanently shut down on December 18, 2026, at 10:00 AM PST, making the game inaccessible. Please do not purchase any more in-game currency. You may continue spending your existing currency in Infinite Realms until shutdown."}]
+
+
+HTTP [20:13:43.018 2026-11-14] realm-list-original https://nexus.zenithmmo.com/api/realm/list -> 0
+--- Request headers
+--- Request body
+{"infinite-realm-01-asia":{"name":"infinite_realm_01_asia","region":"asia","workerHost":"35.221.198.166","workerPort":31005,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"infinite-realm-01-eu":{"name":"infinite_realm_01_eu","region":"eu","workerHost":"35.189.206.234","workerPort":31760,"load":0.041666666666666664,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"soulless":{"name":"Soulless","region":"us-west","workerHost":"35.233.229.124","workerPort":30376,"load":0,"tags":["prod-build40_psn"],"version":"cs-56555--develop"},"tidekeeper-oceania":{"name":"tidekeeper_oceania","region":"oceania","workerHost":"34.151.121.204","workerPort":31497,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-01-oceania":{"name":"infinite_realm_01_oceania","region":"oceania","workerHost":"34.116.101.216","workerPort":30488,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"defender-eu":{"name":"defender_eu","region":"eu","workerHost":"34.78.7.58","workerPort":31682,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"prod-instances-2":{"name":"prod-instances-2","region":"us-east","workerHost":"35.227.81.236","workerPort":32087,"load":0,"tags":["4BB7B","instances"],"version":"cs-56555--develop"},"aether-us-east":{"name":"\taether_us_east","region":"us-east","workerHost":"35.196.23.100","workerPort":30829,"load":0.020833333333333332,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-00-us-west":{"name":"infinite_realm_00_us_west","region":"us-east","workerHost":"34.74.250.163","workerPort":30362,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"prod-instances-1":{"name":"prod-instances-1","region":"us-west","workerHost":"35.230.107.81","workerPort":30879,"load":0,"tags":["4BB7B","instances"],"version":"cs-56555--develop"},"titan-eu":{"name":"titan_eu","region":"eu","workerHost":"35.205.6.88","workerPort":31505,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"acolyte-us-west":{"name":"acolyte_us_west","region":"us-west","workerHost":"34.82.168.253","workerPort":31776,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-01-us-west":{"name":"infinite_realm_01_us_west","region":"us-west","workerHost":"34.127.100.122","workerPort":31496,"load":0.0625,"tags":["prod-build40_rei"],"version":"cs-56555--develop"}}
+--- Response headers
+
+
+HTTP [20:13:43.019 2026-11-14] GET https://nexus.zenithmmo.com/api/realm/list -> 200
+Info: realm list rewritten: infinite-realm-01-asia: 35.221.198.166:31005 -> 127.0.0.1:27782; infinite-realm-01-eu: 35.189.206.234:31760 -> 127.0.0.1:27783; soulless: 35.233.229.124:30376 -> 127.0.0.1:27784; tidekeeper-oceania: 34.151.121.204:31497 -> 127.0.0.1:27777; infinite-realm-01-oceania: 34.116.101.216:30488 -> 127.0.0.1:27785; defender-eu: 34.78.7.58:31682 -> 127.0.0.1:27778; prod-instances-2: 35.227.81.236:32087 -> 127.0.0.1:27786; aether-us-east: 35.196.23.100:30829 -> 127.0.0.1:27779; infinite-realm-00-us-west: 34.74.250.163:30362 -> 127.0.0.1:27787; prod-instances-1: 35.230.107.81:30879 -> 127.0.0.1:27788; titan-eu: 35.205.6.88:31505 -> 127.0.0.1:27780; acolyte-us-west: 34.82.168.253:31776 -> 127.0.0.1:27781; infinite-realm-01-us-west: 34.127.100.122:31496 -> 127.0.0.1:27789
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Authorization: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+Authentication: Bearer roViqCijOhHFLqQ6UnPhOcJ4yFU8MlgGUJO9.pqLlN1GwcC25D5slOwjoNNI7W5UQUptGLwFXXMKUHgjlyz4aJBB6AvXxKDyyieKoMdeqtVI9VCy0EDB9NgHzOakgRNsnEuhxNgc0JZP1WPJ9mP.cQezc8pzfKqcYTMrDoSrOk3R8HiLhMPusnCEFJ79WOl
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:42 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"9a8-MSSdpj08LKEL97Ype0BPfuQTzXA"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Mq6%2F5Gyqg7A9NnB6LyewpqkOTo10zBNgdJ79xmBHv0QmUvIsNVp9g3Yn5PeaAgcymNFXomFaIaC7gSOQzUyMYZ8lDQklGR9zXItKvoasV3efq4WA4UwjryhsgFINB%2FFraYqyz80%3D"}]}
+Server: cloudflare
+CF-RAY: a5a855c21e291633-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+{"infinite-realm-01-asia":{"name":"infinite_realm_01_asia","region":"asia","workerHost":"127.0.0.1","workerPort":27782,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"infinite-realm-01-eu":{"name":"infinite_realm_01_eu","region":"eu","workerHost":"127.0.0.1","workerPort":27783,"load":0.041666666666666664,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"soulless":{"name":"Soulless","region":"us-west","workerHost":"127.0.0.1","workerPort":27784,"load":0,"tags":["prod-build40_psn"],"version":"cs-56555--develop"},"tidekeeper-oceania":{"name":"tidekeeper_oceania","region":"oceania","workerHost":"127.0.0.1","workerPort":27777,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-01-oceania":{"name":"infinite_realm_01_oceania","region":"oceania","workerHost":"127.0.0.1","workerPort":27785,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"defender-eu":{"name":"defender_eu","region":"eu","workerHost":"127.0.0.1","workerPort":27778,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"prod-instances-2":{"name":"prod-instances-2","region":"us-east","workerHost":"127.0.0.1","workerPort":27786,"load":0,"tags":["4BB7B","instances"],"version":"cs-56555--develop"},"aether-us-east":{"name":"\taether_us_east","region":"us-east","workerHost":"127.0.0.1","workerPort":27779,"load":0.020833333333333332,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-00-us-west":{"name":"infinite_realm_00_us_west","region":"us-east","workerHost":"127.0.0.1","workerPort":27787,"load":0,"tags":["prod-build40_rei"],"version":"cs-56555--develop"},"prod-instances-1":{"name":"prod-instances-1","region":"us-west","workerHost":"127.0.0.1","workerPort":27788,"load":0,"tags":["4BB7B","instances"],"version":"cs-56555--develop"},"titan-eu":{"name":"titan_eu","region":"eu","workerHost":"127.0.0.1","workerPort":27780,"load":0,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"acolyte-us-west":{"name":"acolyte_us_west","region":"us-west","workerHost":"127.0.0.1","workerPort":27781,"load":0.014285714285714285,"tags":["4BB7B","prod-build40"],"version":"cs-56555--develop"},"infinite-realm-01-us-west":{"name":"infinite_realm_01_us_west","region":"us-west","workerHost":"127.0.0.1","workerPort":27789,"load":0.0625,"tags":["prod-build40_rei"],"version":"cs-56555--develop"}}
+
+
+HTTP [20:13:48.249 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:48 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wrchtcFBIKENK1X6ft3w1PSb%2F4ofzoX047lm8CXSptw1LPOjQ21EjHbuByxQJ%2BjaK5xA0H%2F2doW1AwbRN8yxaqf3UFWY1MiRyS211hZmIH%2Bw1wdpCS7jFe0gMgp8zBMM9%2Fl2z5U%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a855e30c8a1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a855e30c8a1633',t:'MTc5NDY4MzYyOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a855e30c8a1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:53.989 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:53 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XjnKBmNj8BTg%2BAPBh%2BuSonheAzpH5U%2BKBeDDGG0GvdTx%2FjkXEBuwLapjLTf3Vf18YcJnAzwdtF2Xj67GqtaT4aFRCRwyA6Htz5whwn4nt4EoV4QAk%2FWuyAwN0894%2B1LzytpI4q0%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a85606fd391633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a85606fd391633',t:'MTc5NDY4MzYzMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a85606fd391633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:13:55.748 2026-11-14] GET https://nexus.zenithmmo.com/api/tiny-content/prod/level_stats/public -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:55 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"8854-sYtbqWt5ozIeAlhFs/erivhkB0E"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=R4NOGDGfqFzjuHQMFCdqJV4JTgStyRAq9KZxMTxXYNc5yjCt7%2FcB4k50u4sjwKp74T%2BRtruCTMHZa4QQ7A9z%2BOFaZFL30ocxWG%2FPN1tue0wFx%2BSFSrfWdm5oRixd%2FmB0Qtc0hTA%3D"}]}
+Server: cloudflare
+CF-RAY: a5a85610ae761633-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+[{"hp":500,"rage":40,"level":1,"speed":11,"attack":10,"defense":110,"essence":0,"stamina":10,"support":10,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":550,"rage":40,"level":2,"speed":0,"attack":12,"defense":12,"essence":0,"stamina":10,"support":12,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":600,"rage":41,"level":3,"speed":0,"attack":14,"defense":14,"essence":0,"stamina":10,"support":14,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":650,"rage":41,"level":4,"speed":0,"attack":16,"defense":16,"essence":0,"stamina":10,"support":16,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":700,"rage":42,"level":5,"speed":0,"attack":18,"defense":18,"essence":0,"stamina":10,"support":18,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":750,"rage":42,"level":6,"speed":0,"attack":20,"defense":20,"essence":0,"stamina":10,"support":20,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":800,"rage":43,"level":7,"speed":0,"attack":22,"defense":22,"essence":0,"stamina":10,"support":22,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":850,"rage":43,"level":8,"speed":0,"attack":24,"defense":24,"essence":0,"stamina":10,"support":24,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":900,"rage":44,"level":9,"speed":0,"attack":26,"defense":26,"essence":0,"stamina":10,"support":26,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":950,"rage":44,"level":10,"speed":0,"attack":28,"defense":28,"essence":0,"stamina":10,"support":28,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1000,"rage":45,"level":11,"speed":0,"attack":30,"defense":30,"essence":0,"stamina":10,"support":30,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1050,"rage":45,"level":12,"speed":0,"attack":32,"defense":32,"essence":0,"stamina":10,"support":32,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1100,"rage":46,"level":13,"speed":0,"attack":34,"defense":34,"essence":0,"stamina":10,"support":34,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1150,"rage":46,"level":14,"speed":0,"attack":36,"defense":36,"essence":0,"stamina":10,"support":36,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1200,"rage":47,"level":15,"speed":0,"attack":38,"defense":38,"essence":0,"stamina":10,"support":38,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1250,"rage":47,"level":16,"speed":0,"attack":40,"defense":40,"essence":0,"stamina":10,"support":40,"className":"blade_master","crit_chance":10,"attack_speed":20,"casting_speed":20},{"hp":1300,"rage":48,"level":17,"speed":0,"attack":42,"defense":42,"essence":30,"stamina":10,"support":42,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1350,"rage":48,"level":18,"speed":0,"attack":44,"defense":44,"essence":30,"stamina":10,"support":44,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1400,"rage":49,"level":19,"speed":0,"attack":46,"defense":46,"essence":30,"stamina":10,"support":46,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1450,"rage":49,"level":20,"speed":0,"attack":48,"defense":48,"essence":30,"stamina":10,"support":48,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1500,"rage":50,"level":21,"speed":0,"attack":50,"defense":50,"essence":30,"stamina":10,"support":50,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1550,"rage":50,"level":22,"speed":0,"attack":52,"defense":52,"essence":30,"stamina":10,"support":52,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1600,"rage":51,"level":23,"speed":0,"attack":54,"defense":54,"essence":30,"stamina":10,"support":54,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1650,"rage":51,"level":24,"speed":0,"attack":56,"defense":56,"essence":30,"stamina":10,"support":56,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1700,"rage":52,"level":25,"speed":0,"attack":58,"defense":58,"essence":30,"stamina":10,"support":58,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1750,"rage":52,"level":25,"speed":0,"attack":60,"defense":60,"essence":30,"stamina":10,"support":60,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1800,"rage":53,"level":26,"speed":0,"attack":62,"defense":62,"essence":30,"stamina":10,"support":62,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1850,"rage":53,"level":27,"speed":0,"attack":64,"defense":64,"essence":30,"stamina":10,"support":64,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1900,"rage":54,"level":28,"speed":0,"attack":66,"defense":66,"essence":30,"stamina":10,"support":66,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1950,"rage":54,"level":29,"speed":0,"attack":68,"defense":70,"essence":30,"stamina":10,"support":68,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2000,"rage":55,"level":30,"speed":0,"attack":70,"defense":70,"essence":30,"stamina":10,"support":70,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":55,"level":31,"speed":0,"attack":72,"defense":72,"essence":30,"stamina":10,"support":72,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2100,"rage":56,"level":32,"speed":0,"attack":74,"defense":74,"essence":30,"stamina":10,"support":74,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2150,"rage":56,"level":33,"speed":0,"attack":76,"defense":76,"essence":30,"stamina":10,"support":76,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2200,"rage":57,"level":34,"speed":0,"attack":78,"defense":78,"essence":30,"stamina":10,"support":78,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2250,"rage":57,"level":35,"speed":0,"attack":80,"defense":80,"essence":30,"stamina":10,"support":80,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2300,"rage":58,"level":36,"speed":0,"attack":82,"defense":82,"essence":30,"stamina":10,"support":82,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":58,"level":37,"speed":0,"attack":84,"defense":84,"essence":30,"stamina":10,"support":84,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2350,"rage":59,"level":38,"speed":0,"attack":86,"defense":86,"essence":30,"stamina":10,"support":86,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":59,"level":39,"speed":0,"attack":88,"defense":88,"essence":30,"stamina":10,"support":88,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":60,"level":40,"speed":0,"attack":90,"defense":90,"essence":30,"stamina":10,"support":90,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":60,"level":41,"speed":0,"attack":92,"defense":92,"essence":30,"stamina":10,"support":92,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2500,"rage":40,"level":42,"speed":0,"attack":94,"defense":94,"essence":30,"stamina":10,"support":94,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2550,"rage":40,"level":43,"speed":0,"attack":96,"defense":96,"essence":30,"stamina":10,"support":96,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2600,"rage":40,"level":44,"speed":0,"attack":98,"defense":98,"essence":30,"stamina":10,"support":98,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2650,"rage":40,"level":45,"speed":0,"attack":100,"defense":100,"essence":30,"stamina":10,"support":100,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2700,"rage":40,"level":46,"speed":0,"attack":102,"defense":102,"essence":30,"stamina":10,"support":102,"className":"blade_master","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":500,"rage":200,"level":1,"speed":50,"attack":10,"defense":10,"essence":200,"stamina":10,"support":10,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":550,"rage":202,"level":2,"speed":50,"attack":12,"defense":12,"essence":202,"stamina":10,"support":12,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":600,"rage":204,"level":3,"speed":50,"attack":14,"defense":14,"essence":204,"stamina":10,"support":14,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":650,"rage":206,"level":4,"speed":50,"attack":16,"defense":16,"essence":206,"stamina":10,"support":16,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":700,"rage":208,"level":5,"speed":0,"attack":18,"defense":18,"essence":208,"stamina":10,"support":18,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":750,"rage":210,"level":6,"speed":0,"attack":20,"defense":20,"essence":210,"stamina":10,"support":20,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":800,"rage":212,"level":7,"speed":0,"attack":22,"defense":22,"essence":212,"stamina":10,"support":22,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":850,"rage":214,"level":8,"speed":0,"attack":24,"defense":24,"essence":214,"stamina":10,"support":24,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":900,"rage":216,"level":9,"speed":0,"attack":26,"defense":26,"essence":216,"stamina":10,"support":26,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":950,"rage":218,"level":10,"speed":0,"attack":28,"defense":28,"essence":218,"stamina":10,"support":28,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1000,"rage":220,"level":11,"speed":0,"attack":30,"defense":30,"essence":220,"stamina":10,"support":30,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1050,"rage":222,"level":12,"speed":0,"attack":32,"defense":32,"essence":222,"stamina":10,"support":32,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1100,"rage":224,"level":13,"speed":0,"attack":34,"defense":34,"essence":224,"stamina":10,"support":34,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1150,"rage":226,"level":14,"speed":0,"attack":36,"defense":36,"essence":226,"stamina":10,"support":36,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1200,"rage":228,"level":15,"speed":0,"attack":38,"defense":38,"essence":228,"stamina":10,"support":38,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1250,"rage":230,"level":16,"speed":0,"attack":40,"defense":40,"essence":230,"stamina":10,"support":40,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1300,"rage":232,"level":17,"speed":0,"attack":42,"defense":42,"essence":232,"stamina":10,"support":42,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1350,"rage":234,"level":18,"speed":0,"attack":44,"defense":44,"essence":234,"stamina":10,"support":44,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1400,"rage":236,"level":19,"speed":0,"attack":46,"defense":46,"essence":236,"stamina":10,"support":46,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1450,"rage":238,"level":20,"speed":0,"attack":48,"defense":48,"essence":238,"stamina":10,"support":48,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1500,"rage":240,"level":21,"speed":0,"attack":50,"defense":50,"essence":240,"stamina":10,"support":50,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1550,"rage":242,"level":22,"speed":0,"attack":52,"defense":52,"essence":242,"stamina":10,"support":52,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1600,"rage":244,"level":23,"speed":0,"attack":54,"defense":54,"essence":244,"stamina":10,"support":54,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1650,"rage":246,"level":24,"speed":0,"attack":56,"defense":56,"essence":246,"stamina":10,"support":56,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1700,"rage":248,"level":25,"speed":0,"attack":58,"defense":58,"essence":248,"stamina":10,"support":58,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1750,"rage":250,"level":26,"speed":0,"attack":60,"defense":60,"essence":250,"stamina":10,"support":60,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1800,"rage":252,"level":27,"speed":0,"attack":62,"defense":62,"essence":252,"stamina":10,"support":62,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1850,"rage":254,"level":28,"speed":0,"attack":64,"defense":64,"essence":254,"stamina":10,"support":64,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1900,"rage":256,"level":29,"speed":0,"attack":68,"defense":68,"essence":256,"stamina":10,"support":68,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1950,"rage":258,"level":29,"speed":0,"attack":68,"defense":68,"essence":258,"stamina":10,"support":68,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2000,"rage":260,"level":30,"speed":0,"attack":70,"defense":70,"essence":260,"stamina":10,"support":70,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":262,"level":31,"speed":0,"attack":72,"defense":72,"essence":262,"stamina":10,"support":72,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":264,"level":32,"speed":0,"attack":74,"defense":74,"essence":264,"stamina":10,"support":74,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2100,"rage":266,"level":33,"speed":0,"attack":76,"defense":76,"essence":266,"stamina":10,"support":76,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2150,"rage":268,"level":34,"speed":0,"attack":78,"defense":78,"essence":268,"stamina":10,"support":78,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2200,"rage":270,"level":35,"speed":0,"attack":80,"defense":80,"essence":270,"stamina":10,"support":80,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2250,"rage":272,"level":36,"speed":0,"attack":82,"defense":82,"essence":272,"stamina":10,"support":82,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2300,"rage":274,"level":37,"speed":0,"attack":84,"defense":84,"essence":274,"stamina":10,"support":84,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2350,"rage":276,"level":38,"speed":0,"attack":86,"defense":86,"essence":276,"stamina":10,"support":86,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":278,"level":39,"speed":0,"attack":88,"defense":88,"essence":278,"stamina":10,"support":88,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":280,"level":40,"speed":0,"attack":90,"defense":90,"essence":280,"stamina":10,"support":90,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":282,"level":41,"speed":0,"attack":92,"defense":92,"essence":282,"stamina":10,"support":92,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2500,"rage":284,"level":42,"speed":0,"attack":94,"defense":94,"essence":284,"stamina":10,"support":94,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2550,"rage":286,"level":43,"speed":0,"attack":96,"defense":96,"essence":286,"stamina":10,"support":96,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2600,"rage":288,"level":44,"speed":0,"attack":98,"defense":98,"essence":288,"stamina":10,"support":98,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2650,"rage":290,"level":45,"speed":0,"attack":100,"defense":100,"essence":290,"stamina":10,"support":100,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2700,"rage":300,"level":46,"speed":0,"attack":102,"defense":102,"essence":300,"stamina":10,"support":102,"className":"essence_mage","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":500,"rage":40,"level":1,"speed":11,"attack":10,"defense":10,"essence":0,"stamina":10,"support":10,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":550,"rage":40,"level":2,"speed":0,"attack":12,"defense":12,"essence":0,"stamina":10,"support":12,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":600,"rage":41,"level":3,"speed":0,"attack":14,"defense":14,"essence":0,"stamina":10,"support":14,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":650,"rage":41,"level":4,"speed":0,"attack":16,"defense":16,"essence":0,"stamina":10,"support":16,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":700,"rage":42,"level":5,"speed":0,"attack":18,"defense":18,"essence":0,"stamina":10,"support":18,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":750,"rage":42,"level":6,"speed":0,"attack":20,"defense":20,"essence":0,"stamina":10,"support":20,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":800,"rage":43,"level":7,"speed":0,"attack":22,"defense":22,"essence":0,"stamina":10,"support":22,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":850,"rage":43,"level":8,"speed":0,"attack":24,"defense":24,"essence":0,"stamina":10,"support":24,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":900,"rage":44,"level":9,"speed":0,"attack":26,"defense":26,"essence":0,"stamina":10,"support":26,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":950,"rage":44,"level":10,"speed":0,"attack":28,"defense":28,"essence":0,"stamina":10,"support":28,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1000,"rage":45,"level":11,"speed":0,"attack":30,"defense":30,"essence":0,"stamina":10,"support":30,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1050,"rage":45,"level":12,"speed":0,"attack":32,"defense":32,"essence":0,"stamina":10,"support":32,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1100,"rage":46,"level":13,"speed":0,"attack":34,"defense":34,"essence":0,"stamina":10,"support":34,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1150,"rage":46,"level":14,"speed":0,"attack":36,"defense":36,"essence":0,"stamina":10,"support":36,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1200,"rage":47,"level":15,"speed":0,"attack":38,"defense":38,"essence":0,"stamina":10,"support":38,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1250,"rage":47,"level":16,"speed":0,"attack":40,"defense":40,"essence":0,"stamina":10,"support":40,"className":"cyber_ninja","crit_chance":10,"attack_speed":20,"casting_speed":20},{"hp":1300,"rage":48,"level":17,"speed":0,"attack":42,"defense":42,"essence":30,"stamina":10,"support":42,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1350,"rage":48,"level":18,"speed":0,"attack":44,"defense":44,"essence":30,"stamina":10,"support":44,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1400,"rage":49,"level":19,"speed":0,"attack":46,"defense":46,"essence":30,"stamina":10,"support":46,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1450,"rage":49,"level":20,"speed":0,"attack":48,"defense":48,"essence":30,"stamina":10,"support":48,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1500,"rage":50,"level":21,"speed":0,"attack":50,"defense":50,"essence":30,"stamina":10,"support":50,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1550,"rage":50,"level":22,"speed":0,"attack":52,"defense":52,"essence":30,"stamina":10,"support":52,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1600,"rage":51,"level":23,"speed":0,"attack":54,"defense":54,"essence":30,"stamina":10,"support":54,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1650,"rage":51,"level":24,"speed":0,"attack":56,"defense":56,"essence":30,"stamina":10,"support":56,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1700,"rage":52,"level":25,"speed":0,"attack":58,"defense":58,"essence":30,"stamina":10,"support":58,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1750,"rage":52,"level":25,"speed":0,"attack":60,"defense":60,"essence":30,"stamina":10,"support":60,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1800,"rage":53,"level":26,"speed":0,"attack":62,"defense":62,"essence":30,"stamina":10,"support":62,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1850,"rage":53,"level":27,"speed":0,"attack":64,"defense":64,"essence":30,"stamina":10,"support":64,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1900,"rage":54,"level":28,"speed":0,"attack":66,"defense":66,"essence":30,"stamina":10,"support":66,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1950,"rage":54,"level":29,"speed":0,"attack":68,"defense":70,"essence":30,"stamina":10,"support":68,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2000,"rage":55,"level":30,"speed":0,"attack":70,"defense":70,"essence":30,"stamina":10,"support":70,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":55,"level":31,"speed":0,"attack":72,"defense":72,"essence":30,"stamina":10,"support":72,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2100,"rage":56,"level":32,"speed":0,"attack":74,"defense":74,"essence":30,"stamina":10,"support":74,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2150,"rage":56,"level":33,"speed":0,"attack":76,"defense":76,"essence":30,"stamina":10,"support":76,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2200,"rage":57,"level":34,"speed":0,"attack":78,"defense":78,"essence":30,"stamina":10,"support":78,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2250,"rage":57,"level":35,"speed":0,"attack":80,"defense":80,"essence":30,"stamina":10,"support":80,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2300,"rage":58,"level":36,"speed":0,"attack":82,"defense":82,"essence":30,"stamina":10,"support":82,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":58,"level":37,"speed":0,"attack":84,"defense":84,"essence":30,"stamina":10,"support":84,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2350,"rage":59,"level":38,"speed":0,"attack":86,"defense":86,"essence":30,"stamina":10,"support":86,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":59,"level":39,"speed":0,"attack":88,"defense":88,"essence":30,"stamina":10,"support":88,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":60,"level":40,"speed":0,"attack":90,"defense":90,"essence":30,"stamina":10,"support":90,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":60,"level":41,"speed":0,"attack":92,"defense":92,"essence":30,"stamina":10,"support":92,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2500,"rage":40,"level":42,"speed":0,"attack":94,"defense":94,"essence":30,"stamina":10,"support":94,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2550,"rage":40,"level":43,"speed":0,"attack":96,"defense":96,"essence":30,"stamina":10,"support":96,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2600,"rage":40,"level":44,"speed":0,"attack":98,"defense":98,"essence":30,"stamina":10,"support":98,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2650,"rage":40,"level":45,"speed":0,"attack":100,"defense":100,"essence":30,"stamina":10,"support":100,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2700,"rage":40,"level":46,"speed":0,"attack":102,"defense":102,"essence":30,"stamina":10,"support":102,"className":"cyber_ninja","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":500,"rage":200,"level":1,"speed":50,"attack":10,"defense":10,"essence":200,"stamina":10,"support":10,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":550,"rage":202,"level":2,"speed":50,"attack":12,"defense":12,"essence":202,"stamina":10,"support":12,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":600,"rage":204,"level":3,"speed":50,"attack":14,"defense":14,"essence":204,"stamina":10,"support":14,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":650,"rage":206,"level":4,"speed":50,"attack":16,"defense":16,"essence":206,"stamina":10,"support":16,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":700,"rage":208,"level":5,"speed":0,"attack":18,"defense":18,"essence":208,"stamina":10,"support":18,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":750,"rage":210,"level":6,"speed":0,"attack":20,"defense":20,"essence":210,"stamina":10,"support":20,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":800,"rage":212,"level":7,"speed":0,"attack":22,"defense":22,"essence":212,"stamina":10,"support":22,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":850,"rage":214,"level":8,"speed":0,"attack":24,"defense":24,"essence":214,"stamina":10,"support":24,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":900,"rage":216,"level":9,"speed":0,"attack":26,"defense":26,"essence":216,"stamina":10,"support":26,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":950,"rage":218,"level":10,"speed":0,"attack":28,"defense":28,"essence":218,"stamina":10,"support":28,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1000,"rage":220,"level":11,"speed":0,"attack":30,"defense":30,"essence":220,"stamina":10,"support":30,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1050,"rage":222,"level":12,"speed":0,"attack":32,"defense":32,"essence":222,"stamina":10,"support":32,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1100,"rage":224,"level":13,"speed":0,"attack":34,"defense":34,"essence":224,"stamina":10,"support":34,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1150,"rage":226,"level":14,"speed":0,"attack":36,"defense":36,"essence":226,"stamina":10,"support":36,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1200,"rage":228,"level":15,"speed":0,"attack":38,"defense":38,"essence":228,"stamina":10,"support":38,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1250,"rage":230,"level":16,"speed":0,"attack":40,"defense":40,"essence":230,"stamina":10,"support":40,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1300,"rage":232,"level":17,"speed":0,"attack":42,"defense":42,"essence":232,"stamina":10,"support":42,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1350,"rage":234,"level":18,"speed":0,"attack":44,"defense":44,"essence":234,"stamina":10,"support":44,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1400,"rage":236,"level":19,"speed":0,"attack":46,"defense":46,"essence":236,"stamina":10,"support":46,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1450,"rage":238,"level":20,"speed":0,"attack":48,"defense":48,"essence":238,"stamina":10,"support":48,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1500,"rage":240,"level":21,"speed":0,"attack":50,"defense":50,"essence":240,"stamina":10,"support":50,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1550,"rage":242,"level":22,"speed":0,"attack":52,"defense":52,"essence":242,"stamina":10,"support":52,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1600,"rage":244,"level":23,"speed":0,"attack":54,"defense":54,"essence":244,"stamina":10,"support":54,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1650,"rage":246,"level":24,"speed":0,"attack":56,"defense":56,"essence":246,"stamina":10,"support":56,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1700,"rage":248,"level":25,"speed":0,"attack":58,"defense":58,"essence":248,"stamina":10,"support":58,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1750,"rage":250,"level":26,"speed":0,"attack":60,"defense":60,"essence":250,"stamina":10,"support":60,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1800,"rage":252,"level":27,"speed":0,"attack":62,"defense":62,"essence":252,"stamina":10,"support":62,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1850,"rage":254,"level":28,"speed":0,"attack":64,"defense":64,"essence":254,"stamina":10,"support":64,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1900,"rage":256,"level":29,"speed":0,"attack":68,"defense":68,"essence":256,"stamina":10,"support":68,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":1950,"rage":258,"level":29,"speed":0,"attack":68,"defense":68,"essence":258,"stamina":10,"support":68,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2000,"rage":260,"level":30,"speed":0,"attack":70,"defense":70,"essence":260,"stamina":10,"support":70,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":262,"level":31,"speed":0,"attack":72,"defense":72,"essence":262,"stamina":10,"support":72,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2050,"rage":264,"level":32,"speed":0,"attack":74,"defense":74,"essence":264,"stamina":10,"support":74,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2100,"rage":266,"level":33,"speed":0,"attack":76,"defense":76,"essence":266,"stamina":10,"support":76,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2150,"rage":268,"level":34,"speed":0,"attack":78,"defense":78,"essence":268,"stamina":10,"support":78,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2200,"rage":270,"level":35,"speed":0,"attack":80,"defense":80,"essence":270,"stamina":10,"support":80,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2250,"rage":272,"level":36,"speed":0,"attack":82,"defense":82,"essence":272,"stamina":10,"support":82,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2300,"rage":274,"level":37,"speed":0,"attack":84,"defense":84,"essence":274,"stamina":10,"support":84,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2350,"rage":276,"level":38,"speed":0,"attack":86,"defense":86,"essence":276,"stamina":10,"support":86,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2400,"rage":278,"level":39,"speed":0,"attack":88,"defense":88,"essence":278,"stamina":10,"support":88,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":280,"level":40,"speed":0,"attack":90,"defense":90,"essence":280,"stamina":10,"support":90,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2450,"rage":282,"level":41,"speed":0,"attack":92,"defense":92,"essence":282,"stamina":10,"support":92,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2500,"rage":284,"level":42,"speed":0,"attack":94,"defense":94,"essence":284,"stamina":10,"support":94,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2550,"rage":286,"level":43,"speed":0,"attack":96,"defense":96,"essence":286,"stamina":10,"support":96,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2600,"rage":288,"level":44,"speed":0,"attack":98,"defense":98,"essence":288,"stamina":10,"support":98,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2650,"rage":290,"level":45,"speed":0,"attack":100,"defense":100,"essence":290,"stamina":10,"support":100,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5},{"hp":2700,"rage":300,"level":46,"speed":0,"attack":102,"defense":102,"essence":300,"stamina":10,"support":102,"className":"classless","crit_chance":10,"attack_speed":5,"casting_speed":5}]
+
+
+HTTP [20:13:56.047 2026-11-14] GET https://nexus.zenithmmo.com/api/tiny-content/prod/level/public -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Zenith-Client-Version: 2.4.0.56557
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:13:55 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"3df-jvUy7VnkEUr+Gb+Pl3zQf1Fsu8g"
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=96Fb70Bj8YAg%2BZCrjYcweb1S5w6Bxs%2Fheca5mLm4riopMjWa%2Ftsh70LrWeZiPPnTzRXKWnwoRqRotCmAXqrND5o6BY8TwwcBfT3%2BTfcBr%2F8KbXyjw3CS1ekRiRTeIBhTcMbr%2F5Y%3D"}]}
+Server: cloudflare
+CF-RAY: a5a85613084e1633-DUS
+Content-Type: application/json; charset=utf-8
+--- Response body
+[{"XP":0,"level":1},{"XP":6000,"level":2},{"XP":14000,"level":3},{"XP":24000,"level":4},{"XP":36000,"level":5},{"XP":50000,"level":6},{"XP":66000,"level":7},{"XP":84000,"level":8},{"XP":104000,"level":9},{"XP":140800,"level":10},{"XP":169180,"level":11},{"XP":199540,"level":12},{"XP":231880,"level":13},{"XP":266200,"level":14},{"XP":302500,"level":15},{"XP":340780,"level":16},{"XP":381040,"level":17},{"XP":423280,"level":18},{"XP":467500,"level":19},{"XP":513700,"level":20},{"XP":561880,"level":21},{"XP":612040,"level":22},{"XP":664180,"level":23},{"XP":718300,"level":24},{"XP":774400,"level":25},{"XP":832480,"level":26},{"XP":892540,"level":27},{"XP":954580,"level":28},{"XP":1018600,"level":29},{"XP":1084600,"level":30},{"XP":1161600,"level":31},{"XP":1249600,"level":32},{"XP":1348600,"level":33},{"XP":1458600,"level":34},{"XP":1579600,"level":35},{"XP":1717100,"level":36},{"XP":1871100,"level":37},{"XP":2041600,"level":38},{"XP":2228600,"level":39},{"XP":2432100,"level":40}]
+
+
+HTTP [20:14:00.345 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:00 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cOPsuOX7THtZyi%2FSRpxjcj69TlgKv239Q9D9MQx7GTR8GIfQJtUW0F4Ozm6%2BCz2LkPPrTu5XnDYpNKtV9BRt7d7eWbp%2BIEsLP6TkGqap1C7K62%2Fpe%2FFgXYv7SySJTwLpyJViL3o%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a8562e9dca1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a8562e9dca1633',t:'MTc5NDY4MzY0MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a8562e9dca1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:14:06.842 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:06 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GjUodZvcF3atSMT1AelJyqLG7qFZx7ZzzJvnYcUxsTkGGUENo3aZ9vhVnWgmQHLfPC9QMD50W90rVAQErTlYWZKYpFF6w2ob32jNHn%2B5xWfBCAwZTTQojnAFvlfoR07YmEo3vS4%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a85657493e1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a85657493e1633',t:'MTc5NDY4MzY0Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a85657493e1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:14:21.471 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:21 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Q6O%2BKQ4UH492ndRzFXFRQzVGhXUIZz80JNkD57Ei1b9ZgKPjjOphAB%2F%2FR4ad8qw396KAkx6FduSA3Jw66%2BgfxvSxYfgY%2BAI6T0prPcNUNgBhMjTP32CoQDCofIyMhABcgYvFKUs%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a856b2bbad1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a856b2bbad1633',t:'MTc5NDY4MzY2MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a856b2bbad1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:14:29.649 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:29 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GmRJ5G0gYlXeL2SKlUE55Bj88oEFxpxGJeqCmTJK8GatTrYIcyzi3KuhCOWGz9wGW%2BtlIF03rruZRB7T%2BiikJDrP7C03fQkZaYiUEycRdcPCAqdJcZtrVJIRH1zTQS9N5Fx%2BHjM%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a856e5d9fd1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a856e5d9fd1633',t:'MTc5NDY4MzY2OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a856e5d9fd1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:14:38.072 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:34.864Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":79.8124416,"EventTimestamp":"2026-11-14T19:14:34.864Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:37 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 655edb09d03d47788d3bd270f4ad7a3d
+x-tracecontext-traceid: b65e6f3bea39f419b6f1c29380e8160a
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191437Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg000000001gsn
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:14:38.911 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:35.175Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":80.1230976,"EventTimestamp":"2026-11-14T19:14:35.175Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:38 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: d854d25b11f248fcb9d6436b3a09b07b
+x-tracecontext-traceid: 616d11351832298f394c4b6a774333d1
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191438Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg000000001gu0
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:14:39.124 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:35.207Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":80.1552021,"EventTimestamp":"2026-11-14T19:14:35.207Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:38 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 27687fc0025141fa9054f62273541f15
+x-tracecontext-traceid: 858420ee6e78f1e83b6766907410e579
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191438Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg000000001guk
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:14:39.137 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:35.214Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":80.1623899,"EventTimestamp":"2026-11-14T19:14:35.214Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:39 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 87d13af2431941f69e68ba5664451bee
+x-tracecontext-traceid: 65efe159c35aa78034db92e0cf269bc0
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191438Z-r1b66b59fc8h9x7nhC1FRA2n4w0000003kt000000000yydx
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:14:39.189 2026-11-14] GET https://nexus.zenithmmo.com/ -> 200
+--- Request headers
+Accept: */*
+Host: nexus.zenithmmo.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2022.3.12f1
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:39 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Next.js
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XjjMCE0rvHhMwHlSf3aiHtuHsu2NMAAP65FiodWia7S0mCGc5PmxJB0lCzvu6o42xMv8ifKZS4Kvln8K%2Bc3urQKzNqaIN6WioJglRcJc53nvb8%2FKsGtVCKiyxOpxb%2FeMkLUb7ww%3D"}]}
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Strict-Transport-Security: max-age=15724800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: PUT, GET, POST, OPTIONS, DELETE, PATCH
+Access-Control-Allow-Headers: Authorization,DNT,X-CustomHeader,X-LANG,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,X-Api-Key,X-Device-Id,Access-Control-Allow-Origin
+Access-Control-Max-Age: 1728000
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a5a857216f9c1633-DUS
+Content-Type: text/html; charset=utf-8
+--- Response body
+<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/372f3faddf5ae63d.css" as="style"/><link rel="stylesheet" href="/_next/static/css/372f3faddf5ae63d.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-46e6987d29ee1c78.js" defer=""></script><script src="/_next/static/chunks/framework-0e90cbf53d3785fb.js" defer=""></script><script src="/_next/static/chunks/main-a0853fbc3d9f629b.js" defer=""></script><script src="/_next/static/chunks/pages/_app-4199895c015de2e4.js" defer=""></script><script src="/_next/static/chunks/pages/index-35d1c9fa4cd135d5.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_buildManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_ssgManifest.js" defer=""></script><script src="/_next/static/ZeKP6PxeMiI6rjoClXXap/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"ZeKP6PxeMiI6rjoClXXap","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a857216f9c1633',t:'MTc5NDY4MzY3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a857216f9c1633',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+HTTP [20:14:39.299 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:35.244Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":80.1923774,"EventTimestamp":"2026-11-14T19:14:35.244Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:39 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 4e3f75a74f00422b86dd6b51f0ebe306
+x-tracecontext-traceid: dd5889105290e75d990e935a898f1a6c
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191439Z-r1b66b59fc8x9qrjhC1FRAhhrg00000019gg000000005z6f
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:14:39.314 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:14:35.296Z","Payload":{"FocusID":"03e74391-1675-4f98-a912-667ba0313399","FocusState":false,"FocusStateDuration":80.2443313,"EventTimestamp":"2026-11-14T19:14:35.296Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:14:39 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 5dd0fc7946bd4ee6a8ab55f8f1dc8ce6
+x-tracecontext-traceid: 987a5bedd3271f6c75c4fcd8150dbcd4
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T191439Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg000000001gus
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.315 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 2903
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.723Z","Payload":{"FocusID":"9f1a8281-5473-4cc4-af80-7664380ca929","FocusState":true,"FocusStateDuration":548.4270791,"EventTimestamp":"2026-11-14T19:23:43.723Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.729Z","Payload":{"FocusID":"c546cafc-be49-4251-b437-cbc627b06e5e","FocusState":true,"FocusStateDuration":548.43320499999993,"EventTimestamp":"2026-11-14T19:23:43.729Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.734Z","Payload":{"FocusID":"56f77507-9b6b-446d-8034-4379df429a7d","FocusState":true,"FocusStateDuration":548.4380216,"EventTimestamp":"2026-11-14T19:23:43.734Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.737Z","Payload":{"FocusID":"74a2d6a6-f29e-443e-8193-908531d695b5","FocusState":true,"FocusStateDuration":548.4410705,"EventTimestamp":"2026-11-14T19:23:43.737Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.749Z","Payload":{"FocusID":"e4d872c4-5c7b-4187-a14e-f68f3c306622","FocusState":true,"FocusStateDuration":548.452503,"EventTimestamp":"2026-11-14T19:23:43.749Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:23:43.783Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":true,"FocusStateDuration":548.4870566,"EventTimestamp":"2026-11-14T19:23:43.783Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:09.868Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.0844369,"EventTimestamp":"2026-11-14T19:24:09.868Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 39bbd37efab74b8aa78c05392a513c28
+x-tracecontext-traceid: 94dd59ac72c8a5ff7a3ddb6749740cc8
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 3
+x-azure-ref: 20261114T192411Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg00000000263d
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.471 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 457
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:09.937Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.154041799999998,"EventTimestamp":"2026-11-14T19:24:09.937Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 33e037833b5746829a4aff5a1b1b84d9
+x-tracecontext-traceid: a9f7ccd6ec8dc17ea535942146a2dd04
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 2
+x-azure-ref: 20261114T192411Z-r1b66b59fc8djs7xhC1FRA24gn0000003kk0000000001tcd
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.525 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:09.906Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.1227783,"EventTimestamp":"2026-11-14T19:24:09.906Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: b3cbf0b95b224a8d9dcdf2afabc0daef
+x-tracecontext-traceid: 5dea140c3587ae679ba6f4d9585e93a7
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192411Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg00000000263p
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.661 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 449
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:09.973Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.1895468,"EventTimestamp":"2026-11-14T19:24:09.973Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: f44dc31feffd48e486a9eb491c687174
+x-tracecontext-traceid: 947d91a4cbb5eccc09125314d9e90c4e
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 2
+x-azure-ref: 20261114T192411Z-r1b66b59fc8rs4qfhC1FRA76540000003r8g0000000050us
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.715 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 447
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:09.95Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.1668679,"EventTimestamp":"2026-11-14T19:24:09.95Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: bbf4ba88bacd4ccbbe000beb8d4b6410
+x-tracecontext-traceid: 08b81716e0c54d0e4349fa3dbf01a8c4
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192411Z-r1b66b59fc8djs7xhC1FRA24gn0000003kk0000000001tcn
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:11.765 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 447
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:10.38Z","Payload":{"FocusID":"e867e318-f114-4622-af71-d2ba13e614e7","FocusState":false,"FocusStateDuration":26.5971101,"EventTimestamp":"2026-11-14T19:24:10.38Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:11 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 11010502ec5746358e13902c5d6958b7
+x-tracecontext-traceid: 2364c9f583ea2fceba18be35102ca519
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192411Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg00000000263w
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.127 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 2890
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.79Z","Payload":{"FocusID":"6b4fd51d-ca63-485e-8553-6dfe5d3a3a8e","FocusState":true,"FocusStateDuration":5.4095284,"EventTimestamp":"2026-11-14T19:24:15.79Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.796Z","Payload":{"FocusID":"73e7d723-0834-4cd9-8099-c72f5528cf55","FocusState":true,"FocusStateDuration":5.4156602,"EventTimestamp":"2026-11-14T19:24:15.796Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.804Z","Payload":{"FocusID":"ea0a703e-2bcc-4d7d-91db-7e2e842f048b","FocusState":true,"FocusStateDuration":5.423845,"EventTimestamp":"2026-11-14T19:24:15.804Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.806Z","Payload":{"FocusID":"8c34ba60-ce61-4fa5-9c0e-b2a08a7d2588","FocusState":true,"FocusStateDuration":5.4258840999999993,"EventTimestamp":"2026-11-14T19:24:15.806Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.822Z","Payload":{"FocusID":"67d373cd-8aa5-40ed-967b-43c36d69b4d3","FocusState":true,"FocusStateDuration":5.4414476,"EventTimestamp":"2026-11-14T19:24:15.822Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.842Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":true,"FocusStateDuration":5.4613209,"EventTimestamp":"2026-11-14T19:24:15.842Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.875Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.0335467,"EventTimestamp":"2026-11-14T19:24:15.875Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: cbc4b76d7ac04ed19bdf6f15c17c50b7
+x-tracecontext-traceid: 2ef45afcc49457d71b467161d84013b9
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 2
+x-azure-ref: 20261114T192415Z-r1b66b59fc8rs4qfhC1FRA76540000003rbg0000000026as
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.131 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 457
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.89Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.048598999999999996,"EventTimestamp":"2026-11-14T19:24:15.89Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 6af1862b0a5f46ee9ad1973af968471f
+x-tracecontext-traceid: 639a4e112742b71a069db8c9ada58fa0
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 2
+x-azure-ref: 20261114T192415Z-r1b66b59fc8rs4qfhC1FRA76540000003r8g0000000050zu
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.138 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 448
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.888Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.0460049,"EventTimestamp":"2026-11-14T19:24:15.888Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 432afeab1fc3443cbcbb8fee4fbb0987
+x-tracecontext-traceid: 3f596df7b9597fa063cc18c46e567e4f
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192415Z-r1b66b59fc8djs7xhC1FRA24gn0000003kk0000000001tgw
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.141 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 448
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.904Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.0625792,"EventTimestamp":"2026-11-14T19:24:15.904Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 4b8273359a9b498b90b9ef0fcb569877
+x-tracecontext-traceid: e9ae0120f2cc8bdbb3ac1471da479508
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 2
+x-azure-ref: 20261114T192415Z-r1b66b59fc8g77nxhC1FRA4y2g0000003kcg0000000003zf
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.293 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 447
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.919Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.077622,"EventTimestamp":"2026-11-14T19:24:15.919Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: 7ad1514e81164074985ca8e9601c2a77
+x-tracecontext-traceid: 520a11df8da10344692c2542e0e509c1
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192416Z-r1b66b59fc84jmcnhC1FRA3t880000003nb000000000ax4z
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:16.594 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 448
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:15.881Z","Payload":{"FocusID":"a6623cc3-d793-4d42-aac6-4461d92251ed","FocusState":false,"FocusStateDuration":0.0396971,"EventTimestamp":"2026-11-14T19:24:15.881Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:16 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: d85ebd4f00144c728a54b50a2d5d4f2c
+x-tracecontext-traceid: 3790c7b322c91feb5eef35df83b788fa
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192416Z-r1b66b59fc8g77nxhC1FRA4y2g0000003kcg000000000400
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
+HTTP [20:24:36.952 2026-11-14] POST https://4bb7b.playfabapi.com/Event/WriteEvents?sdk=UnitySDK-2.76.191015 -> 200
+--- Request headers
+Accept: */*
+Host: 4bb7b.playfabapi.com
+User-Agent: UnityPlayer/2022.3.12f1 (UnityWebRequest/1.0, libcurl/8.1.1-DEV)
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Content-Length: 2483
+X-ReportErrorAsSuccess: true
+X-PlayFabSDK: UnitySDK-2.76.191015
+X-Unity-Version: 2022.3.12f1
+--- Request body
+{"Events":[{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.547Z","Payload":{"FocusID":"2abc6475-22a3-4c64-a1c8-b003b0f80512","FocusState":true,"FocusStateDuration":1.628302,"EventTimestamp":"2026-11-14T19:24:17.547Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.555Z","Payload":{"FocusID":"f2d062a5-183a-4b38-94f9-22f697310ce6","FocusState":true,"FocusStateDuration":1.6361845,"EventTimestamp":"2026-11-14T19:24:17.555Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.56Z","Payload":{"FocusID":"00791b25-7ef0-4c9e-91cf-2643e9421b57","FocusState":true,"FocusStateDuration":1.6407863999999999,"EventTimestamp":"2026-11-14T19:24:17.56Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.563Z","Payload":{"FocusID":"a142f5c2-0da2-4187-891b-2057e36be4d8","FocusState":true,"FocusStateDuration":1.6438502,"EventTimestamp":"2026-11-14T19:24:17.563Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.571Z","Payload":{"FocusID":"368bc6b9-1b29-417d-b3d8-b3faea328e7a","FocusState":true,"FocusStateDuration":1.6522667,"EventTimestamp":"2026-11-14T19:24:17.571Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null},{"Entity":{"Id":null,"Type":null},"EventNamespace":"com.playfab.events.sessions","Name":"client_focus_change","OriginalId":null,"OriginalTimestamp":"2026-11-14T19:24:17.582Z","Payload":{"FocusID":"42d18c6b-7d2e-4a5f-bb06-f3e5bf93daaa","FocusState":true,"FocusStateDuration":1.6626037,"EventTimestamp":"2026-11-14T19:24:17.582Z","ClientSessionID":"00000000-0000-0000-0000-000000000000"},"PayloadJSON":null}],"AuthenticationContext":null}
+--- Response headers
+Date: Sat, 14 Nov 2026 19:24:36 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Content-Encoding, X-Authentication, X-Authorization, X-PlayFabSDK, X-ReportErrorAsSuccess, X-SecretKey, X-EntityToken, Authorization, x-ms-app, x-ms-client-request-id, x-ms-user-id, traceparent, tracestate, Request-Id
+Access-Control-Allow-Methods: GET, POST
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+x-requestid: b6ca1039d6e74fed95d55f0811639710
+x-tracecontext-traceid: 9c18f4d4f08c57e9cb7de1aa1bdbd16e
+Strict-Transport-Security: max-age=63113852; includeSubDomains; preload
+x-httpstatus: 401
+x-envoy-upstream-service-time: 1
+x-azure-ref: 20261114T192436Z-r1b66b59fc8g77nxhC1FRA4y2g0000003kcg0000000004xk
+X-Cache: CONFIG_NOCACHE
+Accept-Ranges: bytes
+Content-Type: application/json
+--- Response body
+{"code":401,"status":"Unauthorized","error":"NotAuthenticated","errorCode":1074,"errorMessage":"This API method does not allow anonymous callers."}
+
+
