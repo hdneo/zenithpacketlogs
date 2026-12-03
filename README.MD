@@ -19,14 +19,15 @@ The raw files have some have extra sensible data - so the export command removes
 
 
 ```bash
-ZenithSniffer.exe export captures\20261104-210818-proxy-export
+ZenithSniffer.exe export captures\20261104-210818-proxy
 ```
 
-This creates `…-proxy-export\` and `…-proxy-export.zip` next to it. You are free to upload the zip or the proxy folder. 
-You can just add it to the root of this git project.
-If there is one file bigger than 100 MB and the zip is less than 100 MB - just add only the zip of it.
+This creates the folder `…-proxy-export\` next to it. Upload only this export folder (never the original capture folder) – just add it to the root of this git project.
 
-IF you upload the folder pls add a content.txt and explain short what you made in the game and what you captured.
+Files bigger than 99 MB are split automatically into parts (`zenfabric.part01.log`, `zenfabric.part02.log`, ...) because GitHub does not accept files over 100 MB.
+Upload **all** parts – every part is a complete file of its own, and the tools read them together. There is no zip anymore (needs a sniffer version from December 2026 or newer; with an older sniffer you get a zip – then upload the folder, and if a file in it is bigger than 100 MB, update the sniffer and export again).
+
+Pls add a content.txt and explain short what you made in the game and what you captured.
 It doesnt need a long text just something like "killed some mobs, did some quests, teleport".
 It is also ok if you do it as a commit message if you dont want to add the file or just forget it. 
 
